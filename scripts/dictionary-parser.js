@@ -20,7 +20,7 @@ let currentWord = "";
 
 //placeholder function for more complex logics
 function updatePage() {
-    let dict = dicts[`${langFromSel.value}${getLangToSelValue()}${getActionSelValue()}`]
+    let dict = dicts[`${langFromSel.value}${getLangToSelValue()}${getActionSelValue()}`];
     if (dict === undefined) {
         displayTempMessage("No dictionary exists for that selection");
     } else {
