@@ -1,27 +1,39 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML>
 <html lang="en">
-  <head>
-    <title>Quick Translation & Definition</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <link rel="stylesheet" href="popup.css" />
-    <script type="module" src="scripts/sidePanel.js"></script>
-    <script type="module" src="scripts/TabInjection.js"></script>
-    <script type="module" src="scripts/FetchTranslation.js"></script>
-  </head>
-  <body>
-    <h2>Quick Translation & Definition</h2>
-    <form id="options">
-      <button class="selectors" id="enableButton">Translations Enabled</button> 
-      <select class="selectors" name="languages-from-select" id="languagesFrom">
-      </select>
-      <select class="selectors" name="languages-to-select" id="languagesTo">
-      </select>
-      <select class="selectors" name="type-of-select" id="type">
-      </select>
-      <input id="typeWord" type="text" placeholder="Search here or click on a word..."></input>
-    </form>
-    <ol id="result">Definition will appear here</ol>
-  </body>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="scripts/dictionary-parser.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Pocket Dictionary</h1>
+        <section id="choicebox">
+            <div class="head">Actions</div>
+            <br />
+            <select class="selectors" name="action-select" id="action"></select>
+            <select class="selectors" name="languages-from-select" id="languagesFrom"></select>
+            <select class="selectors" name="languages-to-select" id="languagesTo"></select>
+            <br />
+            <input type="checkbox" id="hide-defs"></input>
+            <label for="hide-defs" id="hide-defs-label">Hide definitions</label>
+            <br />
+            <input type="checkbox" id="separate-syns"></input>
+            <label for="separate-syns" id="separate-syns-label">Separate meanings</label>  
+        </section>
+        <section id="searchbox">Alternatively, search for a word here:
+            <br />
+            <input id="textbox"type="text"> </input>
+        </section>
+        <section id="resultbox">
+            <!-- <div class="head" id="word">Result</div>    
+            <br />
+            <div id="result">The result will appear above</div> -->
+        </section>
+    </main>
+    <footer>
+        Written by sobeeit in 2026. Data from NLTK's Open Multilingual Wordnet.
+    </footer>
+</body>
 </html>
-
