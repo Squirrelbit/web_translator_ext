@@ -1,20 +1,50 @@
 body {
-  font-family: 'Courier New', 'monospace';
-  font-size: 16px;
-  /*width: 20rem;*/
-  height: 17rem;
-  background: white;
+    font-family:'Arial', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0;
+    font-size:max(12px,1dvh);
 }
-
+section {
+    border: 3px solid #000000;
+    margin: 9px;
+    padding: 3px;
+    width: fit-content;
+}
+footer {
+    text-align: center;
+    min-height: 10vh;
+}
+.head {
+    font-size:max(24px,3dvh); /*24*/
+    /*border: 3px solid #050505;*/
+}
+#searchbox {
+    font-size:max(12px,1dvh);
+}
 input {
-  font-family: 'Courier New', 'monospace';
-  font-size: 16px;
-  /*width: 20rem;*/
-  background: white;
+    outline: none; 
 }
-.selectors {
-  color: white;
-  background-color: #4f66e8;
-  font-family: inherit;
-  border: none;
+.pos {
+    font-size: max(12px,1dvh); /*12*/
+    font-style: italic;
+    color: #a0a0a0;
+}
+.definition {
+    font-size: max(16px,2dvh); /*16*/
+    font-style: normal;
+    color: #000000;
+}
+.example {
+    font-size: max(16px,2dvh); /*16*/
+    font-style: normal;
+    color: #000000;
+}
+.synonym {
+    font-size: max(16px,2dvh); /*16*/
+    font-style: normal;
+    color: #000000;
+}
+.sense {
+    font-size: max(16px,2dvh); /*16*/
+    font-size:24px;
+    color: 000000;
 }
