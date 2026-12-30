@@ -11,7 +11,7 @@ const hideDefsLabel = document.getElementById("hide-defs-label");
 const separateSynsCheck = document.getElementById("separate-syns");
 const separateSynsLabel = document.getElementById("separate-syns-label");
 
-const langArr = ["en","es","fr","ru"];
+const langArr = ["en","es"];
 // synonym/define are the same fetch request
 const actArr = ["def","syn","trans"]; 
 const actNameArr = ["Define","Synonym","Translate",];
