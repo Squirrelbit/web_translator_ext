@@ -1,26 +1,23 @@
 {
-  "name": "Quick Translation & Definition",
-  "description": "Easily see translations, definitions, and synonyms of words",
-  "version": "0.1",
+  "name": "Pocket Dictionary",
+  "description": "Easily translate and define words",
+  "version": "1.0",
   "manifest_version": 3,
+  "permissions": [
+    "activeTab","sidePanel"
+  ],
+  "side_panel": {
+    "default_path": "index.html"
+  },
   "background": {
-    "service_worker": "scripts/backgroundWorker.js"
+    "service_worker": "scripts/background_worker.js",
+    "type": "module"
   },
   "content_scripts": [
     {
       "matches": [ "<all_urls>" ],
-      "js": [ "scripts/injectedScript.js" ],
+      "js": [ "scripts/injected_script.js" ],
       "run_at": "document_start"
     }
-  ],
-  "permissions": ["sidePanel", "scripting", "activeTab"],
-  "side_panel": {
-    "default_path": "popup.html"
-  },
-  "action": {
-    "default_title": "Click to open"
-  },
-  "externally_connectable": {
-    "matches" : [ "<all_urls>" ]
-  }
+  ]
 }
